@@ -1,0 +1,52 @@
+# --- Android / Gradle -----------------------------------------------------
+*.iml
+.gradle/
+.kotlin/
+build/
+captures/
+.externalNativeBuild
+.cxx
+local.properties
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# --- IDEs -----------------------------------------------------------------
+.idea/
+*.iws
+*.ipr
+.vscode/
+
+# --- OS -------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+
+# --- Signing material -----------------------------------------------------
+# NEVER commit these. Losing them means no in-place upgrade is possible for an
+# already-installed QrMark (every update would need an uninstall, wiping saved
+# codes); leaking them lets someone else ship builds signed as you.
+keystore.properties
+keystore/
+*.jks
+*.keystore
+
+# --- Claude Code / AI assistant artifacts ---------------------------------
+# Everything Claude-related stays local to each developer's machine.
+.claude/
+CLAUDE.md
+CLAUDE.local.md
+.claude-*
+.claudeignore
+.anthropic/
+.mcp.json
+.mcp.local.json
+
+# Other AI assistant tooling
+.cursor/
+.cursorrules
+.cursorignore
+.aider*
+.continue/
+.codeium/
+.github/copilot-instructions.local.md

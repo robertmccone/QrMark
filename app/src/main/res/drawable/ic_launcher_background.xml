@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Background layer: the app's near-black surface, so the icon reads as part of
+     the same dark theme rather than a bright tile on the launcher. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <path
+        android:fillColor="#16181D"
+        android:pathData="M0,0 h108 v108 h-108 z" />
+
+    <!-- Subtle diagonal lift so the tile has depth under a circular mask. -->
+    <path
+        android:fillColor="#1E2128"
+        android:pathData="M0,108 L108,0 v108 z" />
+</vector>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark-only: a light parent would flash white before Compose draws. -->
+    <style name="Theme.QrMark" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/qr_background</item>
+        <item name="android:statusBarColor">@color/qr_background</item>
+        <item name="android:navigationBarColor">@color/qr_background</item>
+    </style>
+</resources>
