@@ -247,3 +247,20 @@ Navigation Compose 2.8.5 · AGP 8.7.3
 `INTERNET` and `ACCESS_NETWORK_STATE` appear in the merged manifest because ML Kit's
 library declares them. QrMark itself makes no network requests — the barcode model is
 bundled in the APK and runs on-device.
+
+## Known Issues
+
+- The behavior during reordering is a little wonky, once the item has been dragged above or below another one, 
+the item becomes offset by about the height of an item from your finger location (but it keeps moving). This is 
+far worse when you expand the QR Code image in any of the items and then try to move them around, it becomes 
+awkward but still kinda works.
+- When you expand more than one QR Code image, they all stay expanded and showing, which may or may not be 
+expected behavior. Having multiple QR Codes open at once could make someone else attempting to scan one of them 
+challenging. Might change this behavior for that reason.
+- The camera screen when it opens to scan a QR Code is just a full screen camera view, no target lines or anything 
+for the QR Code. It works just fine and grabs a code when it sees it, but people may be more familiar with seeing 
+target lines like in the official Google QR Code reader, so while not necessary it could through people off and 
+if there are multiple QR Codes close together there isn't a good way to isolate the "correct" one just from the 
+camera view, you'd have to cover unwanted ones in the physical space.
+
+
