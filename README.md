@@ -262,5 +262,7 @@ for the QR Code. It works just fine and grabs a code when it sees it, but people
 target lines like in the official Google QR Code reader, so while not necessary it could through people off and 
 if there are multiple QR Codes close together there isn't a good way to isolate the "correct" one just from the 
 camera view, you'd have to cover unwanted ones in the physical space.
-
-
+- When "downloading" (saving a QR Code as image locally to a folder), the QR Code is saved as a PNG, and you can 
+specify the name of the file, but as an image it is just a QR Code without any identifiable information, consider 
+adding the custom name and/or part of the data in the code to the bottom of the image. This would mean it wouldn't 
+be a square image anymore, but the immediate identification for many images might be needed.
