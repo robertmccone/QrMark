@@ -248,7 +248,7 @@ Navigation Compose 2.8.5 · AGP 8.7.3
 library declares them. QrMark itself makes no network requests — the barcode model is
 bundled in the APK and runs on-device.
 
-## Known Issues
+## Known Issues and Possible Features to Add
 
 - The behavior during reordering is a little wonky, once the item has been dragged above or below another one, 
 the item becomes offset by about the height of an item from your finger location (but it keeps moving). This is 
@@ -266,3 +266,7 @@ camera view, you'd have to cover unwanted ones in the physical space.
 specify the name of the file, but as an image it is just a QR Code without any identifiable information, consider 
 adding the custom name and/or part of the data in the code to the bottom of the image. This would mean it wouldn't 
 be a square image anymore, but the immediate identification for many images might be needed.
+- Currently when a QR Code is saved or created, just the data is saved. There are no options for what levels 
+of redundancy to choose from for the QR Code or any other options. Most users don't know enough about QR Codes 
+for that to matter and would just be confused, but for power users, options to control and save those 
+attributes might be desired.
