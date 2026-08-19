@@ -270,3 +270,8 @@ be a square image anymore, but the immediate identification for many images migh
 of redundancy to choose from for the QR Code or any other options. Most users don't know enough about QR Codes 
 for that to matter and would just be confused, but for power users, options to control and save those 
 attributes might be desired.
+- A good addition would be the ability to search (filter) via a text box at the top as saved codes get large.
+- Might be a good idea to allow editing, at least of the custom name, maybe also the text/actual QR Code (but 
+maybe not of the code/text?), as the reason might change (i.e. might be a onion address that you change the 
+server to something else). Other options could be to duplicate a code or something like that, especially if 
+we add different redundancy levels or ability to customize style of code.
